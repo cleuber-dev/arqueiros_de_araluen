@@ -1,0 +1,9 @@
+[
+null,
+{"id":1,"battlerName":"Will","characterIndex":0,"characterName":"WillAndando","classId":5,"equips":[0,0,0,0,0],"faceIndex":0,"faceName":"Will","traits":[{"code":31,"dataId":1,"value":0},{"code":22,"dataId":0,"value":0.97},{"code":22,"dataId":1,"value":0.07}],"initialLevel":1,"maxLevel":15,"name":"Will","nickname":"","note":"","profile":""},
+{"id":2,"battlerName":"HoraceAprendiz","characterIndex":0,"characterName":"HoraceAprendizAndando","classId":8,"equips":[2,3,4,2,0],"faceIndex":0,"faceName":"HoraceAprendiz","traits":[{"code":31,"dataId":1,"value":0},{"code":22,"dataId":0,"value":0.96},{"code":22,"dataId":1,"value":0.02}],"initialLevel":8,"maxLevel":10,"name":"Horace","nickname":"","note":"","profile":""},
+{"id":3,"battlerName":"Arald","characterIndex":0,"characterName":"AraldAndando","classId":2,"equips":[3,17,9,16,0],"faceIndex":0,"faceName":"Arald","traits":[],"initialLevel":10,"maxLevel":10,"name":"Arald","nickname":"","note":"","profile":""},
+{"id":4,"battlerName":"Rodney","characterIndex":0,"characterName":"RodneyAndando","classId":2,"equips":[4,8,18,10,0],"faceIndex":0,"faceName":"Rodney","traits":[],"initialLevel":10,"maxLevel":10,"name":"Rodney","nickname":"","note":"","profile":""},
+{"id":5,"battlerName":"Halt","characterIndex":0,"characterName":"HaltAndando","classId":6,"equips":[4,0,0,3,0],"faceIndex":0,"faceName":"Halt","traits":[],"initialLevel":5,"maxLevel":15,"name":"Halt","nickname":"","note":"","profile":""},
+{"id":6,"battlerName":"Gilan","characterIndex":0,"characterName":"GilanAndando","classId":9,"equips":[1,0,4,2,12],"faceIndex":0,"faceName":"Gilan","traits":[],"initialLevel":8,"maxLevel":15,"name":"Gilan","nickname":"","note":"","profile":""}
+]

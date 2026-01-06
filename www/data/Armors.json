@@ -1,0 +1,21 @@
+[
+null,
+{"id":1,"atypeId":3,"description":"","etypeId":4,"traits":[{"code":22,"dataId":1,"value":0.03}],"iconIndex":135,"name":"Roupa Arqueiro Básica","note":"","params":[0,0,0,0,0,0,5,2],"price":150},
+{"id":2,"atypeId":3,"description":"","etypeId":4,"traits":[{"code":22,"dataId":1,"value":0}],"iconIndex":136,"name":"Armadura Leve","note":"","params":[0,0,0,5,0,0,-1,0],"price":200},
+{"id":3,"atypeId":5,"description":"","etypeId":2,"traits":[{"code":22,"dataId":1,"value":0}],"iconIndex":128,"name":"Escudo Pequeno","note":"","params":[0,0,0,4,0,0,-1,0],"price":120},
+{"id":4,"atypeId":3,"description":"","etypeId":3,"traits":[{"code":22,"dataId":1,"value":-0.01}],"iconIndex":131,"name":"Elmo Leve","note":"","params":[0,0,0,3,0,0,0,0],"price":90},
+{"id":5,"atypeId":1,"description":"","etypeId":4,"traits":[{"code":22,"dataId":1,"value":0.05}],"iconIndex":139,"name":"Roupa Arqueiro ","note":"","params":[0,0,0,0,0,0,8,3],"price":190},
+{"id":6,"atypeId":3,"description":"","etypeId":5,"traits":[{"code":22,"dataId":1,"value":0}],"iconIndex":142,"name":"Luvas Simples","note":"","params":[0,0,2,2,0,0,0,0],"price":75},
+{"id":7,"atypeId":3,"description":"","etypeId":5,"traits":[{"code":22,"dataId":1,"value":0.02}],"iconIndex":140,"name":"Botas Simples","note":"","params":[0,0,0,2,0,0,2,0],"price":75},
+{"id":8,"atypeId":6,"description":"","etypeId":2,"traits":[{"code":22,"dataId":1,"value":0}],"iconIndex":129,"name":"Escudo Grande","note":"","params":[0,0,0,10,0,0,-2,0],"price":0},
+{"id":9,"atypeId":4,"description":"","etypeId":3,"traits":[{"code":22,"dataId":1,"value":0}],"iconIndex":132,"name":"Elmo Pesado","note":"","params":[0,0,0,5,0,0,-1,0],"price":0},
+{"id":10,"atypeId":4,"description":"","etypeId":4,"traits":[{"code":22,"dataId":1,"value":-0.01}],"iconIndex":137,"name":"Armadura Pesada","note":"","params":[0,0,0,15,0,0,-2,0],"price":0},
+{"id":11,"atypeId":1,"description":"","etypeId":5,"traits":[{"code":22,"dataId":1,"value":0}],"iconIndex":143,"name":"Luvas Robustas","note":"","params":[0,0,5,5,0,0,0,0],"price":100},
+{"id":12,"atypeId":1,"description":"","etypeId":5,"traits":[{"code":22,"dataId":1,"value":0.03}],"iconIndex":141,"name":"Botas Robustas","note":"","params":[0,0,0,5,0,0,5,0],"price":100},
+{"id":13,"atypeId":3,"description":"","etypeId":5,"traits":[{"code":22,"dataId":1,"value":0}],"iconIndex":145,"name":"Anel","note":"","params":[5,0,2,2,0,0,1,7],"price":0},
+{"id":14,"atypeId":1,"description":"","etypeId":4,"traits":[{"code":22,"dataId":1,"value":0.07}],"iconIndex":156,"name":"Roupa Arqueiro Especial","note":"","params":[0,0,0,0,0,0,10,5],"price":0},
+{"id":15,"atypeId":1,"description":"","etypeId":5,"traits":[{"code":22,"dataId":1,"value":0.04}],"iconIndex":159,"name":"Botas Arqueiro","note":"","params":[0,0,0,3,0,0,8,2],"price":0},
+{"id":16,"atypeId":4,"description":"","etypeId":4,"traits":[{"code":22,"dataId":1,"value":-0.02}],"iconIndex":157,"name":"Armadura Especial","note":"","params":[0,0,0,25,0,0,-3,0],"price":0},
+{"id":17,"atypeId":6,"description":"","etypeId":2,"traits":[{"code":22,"dataId":1,"value":0}],"iconIndex":155,"name":"Escudo Especial","note":"","params":[0,0,0,15,0,0,-4,0],"price":0},
+{"id":18,"atypeId":4,"description":"","etypeId":3,"traits":[{"code":22,"dataId":1,"value":0}],"iconIndex":158,"name":"Elmo Especial","note":"","params":[0,0,0,8,0,0,-2,0],"price":0}
+]
